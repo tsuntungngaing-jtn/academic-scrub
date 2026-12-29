@@ -1,6 +1,6 @@
 interface:
-  display_name: "工程研究与学术写作"
-  short_description: "整合工程研究证据、中英文论文审校、科学绘图和图文排版"
-  default_prompt: "Use $academic-scrub to prepare a research manuscript with traceable evidence and consistent typography."
+  display_name: "学术写作与原生图表"
+  short_description: "中英文论文起草和语义终审，保留证据边界，使用原软件制作图表与排版"
+  default_prompt: "Use $academic-scrub to write from verified evidence, remove drafting artifacts and preserve original scientific figures and tables."
 policy:
   allow_implicit_invocation: true

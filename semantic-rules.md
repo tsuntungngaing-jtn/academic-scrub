@@ -122,7 +122,7 @@ Test: if the previous paragraph were deleted, would the opening still make sense
 
 Every subscript, software field, custom probe, coordinate, material parameter, strain component, sensitivity metric, mesh metric must be defined at first appearance with physical/operational meaning.
 
-Bad: “Green–Lagrange strain \(E_{xx}\)” alone when \(x\) is non-obvious.  
+Bad: “Green–Lagrange strain \(E_{xx}\)” alone when \(x\) is non-obvious.
 Better: “the axial Green–Lagrange strain \(E_{xx}\), where \(x\) denotes the prescribed loading direction.”
 
 Software builtins: name the field and what it extracts (“…using the solver’s solid.eXX field variable…”). Author-defined probes/operators: say they are defined, and where.
@@ -131,16 +131,16 @@ Software builtins: name the field and what it extracts (“…using the solver�
 
 Do not interchange.
 
-- **calibration** — reference truth / standard / independent datum used to set parameters  
-- **verification** — implementation correctness  
-- **validation** — agreement with reality / independent data  
-- **mesh independence / convergence** — not “validation” by default  
+- **calibration** — reference truth / standard / independent datum used to set parameters
+- **verification** — implementation correctness
+- **validation** — agreement with reality / independent data
+- **mesh independence / convergence** — not “validation” by default
 
 Otherwise: quantify, evaluate, assess, characterize, compare, isolate, investigate, estimate.
 
 ### 6.6 Figures: captions vs body
 
-Caption = how to **read** the figure (what is shown; panels; markers/lines/shading; essential conditions).  
+Caption = how to **read** the figure (what is shown; panels; markers/lines/shading; essential conditions).
 Body = why the figure was built that way; methodology defence; limitations.
 
 Move out of captions: why a point is omitted; why a method is inapplicable; “should not be interpreted as…”; long result discussion.
@@ -149,10 +149,10 @@ Move out of captions: why a point is omitted; why a method is inapplicable; “s
 
 Axes, legends, panel titles, annotations, callouts, colorbars, schematic labels, dashed-line labels.
 
-1. No full sentences in annotations; prefer short labels (“Selected design”, “Design point”).  
-2. No defensive tags (“Not validated”, “Not claimed”, “Cannot establish”) unless that taxonomy *is* the object of study; prefer neutral status (“Experimental verification pending”, “Geometry-driven response”).  
-3. No insider voice (“our design”, “current best”) → “present design”, “selected configuration”, “baseline”, “optimized configuration”.  
-4. Axes = physical quantity + unit.  
+1. No full sentences in annotations; prefer short labels (“Selected design”, “Design point”).
+2. No defensive tags (“Not validated”, “Not claimed”, “Cannot establish”) unless that taxonomy *is* the object of study; prefer neutral status (“Experimental verification pending”, “Geometry-driven response”).
+3. No insider voice (“our design”, “current best”) → “present design”, “selected configuration”, “baseline”, “optimized configuration”.
+4. Axes = physical quantity + unit.
 5. Abbreviations consistent with body (one working name per quantity).
 
 If wording is already fine: `No language revision required.`
@@ -189,8 +189,8 @@ Watch: “The requirement is…”; “The table addresses…”; “evaluates X
 
 ## 11. Convert requirement language into research language
 
-- “must consider both A and B” → “evaluated using both A and B”  
-- “The report needs to compare…” → “The two approaches are compared in terms of…”  
+- “must consider both A and B” → “evaluated using both A and B”
+- “The report needs to compare…” → “The two approaches are compared in terms of…”
 - “The following section discusses the limitations.” → “The main limitations are…”
 
 ## 12. Scientific negation vs defensive negation
@@ -227,7 +227,7 @@ Keep concrete paper–claim links; do not force “literature shows…” generi
 
 ## 20. Technical clarification vs conversation leakage
 
-Keep: “Voltage is calculated from configuration A rather than B.”  
+Keep: “Voltage is calculated from configuration A rather than B.”
 Drop: “not the value from the course example / previous chat.”
 
 ## 21. Paragraph-level reasoning
@@ -236,10 +236,10 @@ Do not scrub sentences in isolation. Ask whether the sentence introduces evidenc
 
 ## 22. Five-step rewrite
 
-1. Classify function.  
-2. Necessity: would a scientifically relevant fact be lost? If no, delete.  
-3. Rewrite only if needed: drop assignment/user/agent/process/defence; keep the proposition; prefer positive definition / evidence status.  
-4. Re-read the paragraph.  
+1. Classify function.
+2. Necessity: would a scientifically relevant fact be lost? If no, delete.
+3. Rewrite only if needed: drop assignment/user/agent/process/defence; keep the proposition; prefer positive definition / evidence status.
+4. Re-read the paragraph.
 5. Stop. Do not polish for “more academic”.
 
 ## 23. Minimal intervention
@@ -266,6 +266,6 @@ Rewrite every sentence; remove every section/report; auto-replace report→study
 
 ## 32–34. Quality test and governing preferences
 
-See SKILL.md quality questions A–F and Parts A–D output contract.
+See [language.md](language.md) for quality questions A–F and the optional Parts A–D audit.
 
 When uncertain, prefer: semantic preservation over stylistic improvement; direct scientific statements over explanations of why the statement is being made; necessary qualification over defensive qualification; research logic over rubric logic; minimal intervention over comprehensive rewriting.
