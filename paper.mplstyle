@@ -1,0 +1,22 @@
+figure.figsize: 3.34646, 2.23097
+font.family: sans-serif
+font.sans-serif: Arial, Microsoft YaHei, Liberation Sans, Noto Sans CJK SC, DejaVu Sans
+font.size: 8
+axes.labelsize: 9
+axes.linewidth: 0.7
+axes.grid: False
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['222222','0072B2','D55E00','009E73']) + cycler('linestyle', ['-','--','-.',':']) + cycler('marker', ['o','s','^','D'])
+lines.linewidth: 1.4
+lines.markersize: 4.5
+legend.frameon: False
+legend.fontsize: 8
+xtick.labelsize: 8
+ytick.labelsize: 8
+figure.constrained_layout.use: True
+image.cmap: viridis
+pdf.fonttype: 42
+svg.fonttype: none
+savefig.dpi: 600
+savefig.facecolor: white
