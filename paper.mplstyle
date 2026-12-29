@@ -1,3 +1,4 @@
+# Fallback only for an existing Matplotlib workflow. Match the manuscript first.
 figure.figsize: 3.34646, 2.23097
 font.family: sans-serif
 font.sans-serif: Arial, Microsoft YaHei, Liberation Sans, Noto Sans CJK SC, DejaVu Sans

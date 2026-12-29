@@ -1,6 +1,6 @@
 interface:
   display_name: "学术写作与原生图表"
-  short_description: "中英文论文起草和语义终审，保留证据边界，使用原软件制作图表与排版"
-  default_prompt: "Use $academic-scrub to write from verified evidence, remove drafting artifacts and preserve original scientific figures and tables."
+  short_description: "写论文先查相近高水平论文的实际排版，在原软件制作图表并复核成稿"
+  default_prompt: "Use $academic-scrub to inspect a comparable high-quality published paper before drafting or designing manuscript figures. Ground typography, colors and tables in the template and observed pages, use native outputs, and check the rendered result."
 policy:
   allow_implicit_invocation: true
